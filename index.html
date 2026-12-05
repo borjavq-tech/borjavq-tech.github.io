@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Política de Privacidad y Eliminación de Cuenta — Naranja TDT World</title>
+  <style>
+    :root {
+      --bg: #0f131a;
+      --card: #181f2a;
+      --accent: #ff8c24;
+      --text: #eef2f7;
+      --muted: #a6b2c2;
+      --border: #2a3445;
+    }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    .wrap {
+      max-width: 820px;
+      margin: 0 auto;
+      padding: 32px 20px 64px;
+    }
+    header {
+      background: linear-gradient(135deg, rgba(255,140,36,0.18), rgba(24,31,42,0.95));
+      border: 1px solid rgba(255,140,36,0.35);
+      border-radius: 20px;
+      padding: 28px;
+      margin-bottom: 24px;
+    }
+    h1 { margin: 0 0 8px; font-size: 1.85rem; }
+    .meta { color: var(--muted); font-size: 0.92rem; margin: 0; }
+    section {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 22px 24px;
+      margin-bottom: 18px;
+    }
+    h2 { margin-top: 0; color: var(--accent); font-size: 1.2rem; }
+    ul { padding-left: 20px; }
+    a { color: var(--accent); }
+    .highlight {
+      background: rgba(255,140,36,0.1);
+      border-left: 4px solid var(--accent);
+      padding: 12px 16px;
+      border-radius: 8px;
+      margin-top: 12px;
+    }
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.85rem;
+      margin-top: 28px;
+    }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <header>
+      <h1>Política de Privacidad — Naranja TDT World</h1>
+      <p class="meta">Versión 1.0 · Última actualización: 2026 · Responsable: Borja VQ · Contacto: <a href="mailto:BorjaVQ@gmail.com">BorjaVQ@gmail.com</a></p>
+    </header>
+
+    <section>
+      <h2>1. Ámbito Legal (España, UE y Sudamérica)</h2>
+      <p>
+        Esta política cumple con el <strong>Reglamento General de Protección de Datos (RGPD - UE 2016/679)</strong> y la <strong>LOPDGDD</strong> en España, así como con las leyes de protección de datos personales de Sudamérica, incluyendo la <strong>LGPD de Brasil (Ley 13.709/2018)</strong>, la <strong>Ley 25.326 de Argentina</strong>, la <strong>Ley 1581 de Colombia</strong>, la <strong>Ley 29733 de Perú</strong>, la <strong>Ley 19.628 de Chile</strong>, y normativas equivalentes de Ecuador, Uruguay, Paraguay y Bolivia.
+      </p>
+    </section>
+
+    <section>
+      <h2>2. Datos que Recopilamos y Finalidad</h2>
+      <ul>
+        <li><strong>Inicio de sesión con Google (Opcional):</strong> Si eliges iniciar sesión con Google, utilizamos Firebase Authentication para recibir tu identificador único (UID), nombre visible y correo electrónico exclusivamente para sincronizar tus canales favoritos y tu lista personal de canales entre dispositivos y ofrecerte la app sin anuncios.</li>
+        <li><strong>Preferencias y Favoritos en la nube (Firebase Firestore):</strong> Almacenamos tus canales favoritos y tus filas personalizadas de la base de datos TDT aislados bajo tu propio identificador privado (<code>/users/{uid}/</code>). Ningún otro usuario puede leer ni modificar tus datos.</li>
+        <li><strong>Modo Invitado y Publicidad (Google AdMob):</strong> Si entras como invitado sin cuenta, mostramos un banner adaptativo discreto de Google AdMob sobre la barra de navegación inferior y anuncios intersticiales cada 2 cambios de canal. Google AdMob puede recopilar identificadores de publicidad y diagnósticos según tu elección de consentimiento. Puedes elegir <strong>Solo anuncios no personalizados</strong> en el primer arranque o en cualquier momento dentro de <em>Privacidad y Aviso Legal</em>.</li>
+        <li><strong>Sugerencias y Contacto:</strong> Cuando nos envías un reporte o consulta desde la pestaña <em>Sugerencias</em>, se abre tu aplicación de correo para enviar el mensaje voluntariamente a <a href="mailto:BorjaVQ@gmail.com">BorjaVQ@gmail.com</a>.</li>
+      </ul>
+    </section>
+
+    <section id="eliminar-cuenta">
+      <h2>3. Cómo Eliminar tu Cuenta y Todos tus Datos</h2>
+      <p>Puedes eliminar permanentemente tu cuenta y todos los datos asociados en cualquier momento por cualquiera de estas dos vías:</p>
+      <ul>
+        <li><strong>Directamente desde la aplicación Android:</strong> Abre <strong>Naranja TDT World</strong> &rarr; toca el icono de <strong>Privacidad (escudo)</strong> arriba a la derecha o ve a <strong>Favoritos</strong> &rarr; pulsa <strong>Eliminar mi cuenta y todos mis datos</strong> y confirma la acción. Esto borra inmediatamente todos tus favoritos en Firestore, tus filas personales de la base de datos y tu cuenta de Firebase Authentication.</li>
+        <li><strong>Por correo electrónico:</strong> Escribe desde tu cuenta de correo a <a href="mailto:BorjaVQ@gmail.com?subject=Solicitud%20de%20eliminaci%C3%B3n%20de%20cuenta%20-%20Naranja%20TDT%20World">BorjaVQ@gmail.com</a> con el asunto <em>«Solicitud de eliminación de cuenta - Naranja TDT World»</em>. Eliminaremos todos tus registros en un plazo máximo de 72 horas y te confirmaremos el borrado.</li>
+      </ul>
+      <div class="highlight">
+        <strong>Sin retención oculta:</strong> Una vez eliminada la cuenta no conservamos copias de tus favoritos ni de tu perfil personal.
+      </div>
+    </section>
+
+    <section>
+      <h2>4. Público Objetivo y Protección de Menores (Mayores de 13 años)</h2>
+      <p>
+        <strong>Naranja TDT World</strong> está dirigida al público general <strong>mayor de 13 años</strong> (en España, el consentimiento autónomo para el tratamiento de datos se sitúa en los 14 años conforme a la LOPDGDD). La aplicación <strong>no está diseñada ni dirigida a menores de 13 años</strong> y no recopila conscientemente datos personales de niños. Si eres padre, madre o tutor legal y detectas que un menor ha facilitado datos, escríbenos a <a href="mailto:BorjaVQ@gmail.com">BorjaVQ@gmail.com</a> para proceder a su borrado inmediato.
+      </p>
+    </section>
+
+    <section>
+      <h2>5. Derechos del Usuario (RGPD / LGPD / ARCO)</h2>
+      <p>
+        Tienes derecho de acceso, rectificación, supresión, oposición, limitación del tratamiento, portabilidad y revocación del consentimiento en cualquier momento. Puedes ejercerlos dentro de la propia aplicación o escribiendo a <a href="mailto:BorjaVQ@gmail.com">BorjaVQ@gmail.com</a>.
+      </p>
+    </section>
+
+    <section>
+      <h2>6. Aviso Legal sobre Emisiones de Televisión (TDT Abierta)</h2>
+      <p>
+        <strong>Naranja TDT World</strong> es un directorio reproductor que únicamente enlaza emisiones de televisión en directo de acceso público, gratuito y legal en abierto (listas públicas comunitarias y señales oficiales abiertas de las propias cadenas). La aplicación <strong>no aloja, retransmite ni modifica</strong> ningún flujo audiovisual, no incluye canales de pago ni elude restricciones geográficas impuestas por los titulares de derechos.
+      </p>
+      <p>
+        Si eres titular de derechos de alguna emisión o logotipo y deseas solicitar su actualización o retirada inmediata, escríbenos a <a href="mailto:BorjaVQ@gmail.com">BorjaVQ@gmail.com</a> y actuaremos en menos de 48 horas.
+      </p>
+    </section>
+
+    <footer>
+      &copy; 2026 Naranja TDT World · Desarrollador: Borja VQ · <a href="mailto:BorjaVQ@gmail.com">BorjaVQ@gmail.com</a>
+    </footer>
+  </main>
+</body>
+</html>
